@@ -5,7 +5,7 @@ Lead frontend engineer in Melbourne. I also build plugins for OpenMediaVault, th
 ## WheelHub
 [WheelHub](https://wheelhub.io) is a rail startup I founded, now in open beta. It's a multi-tenant SaaS on AWS that tracks train wheel wear: it places each gauge reading on its wheel, shows which wheels are closest to their limits, and forecasts lathe work. We're a small team in Australia, building it with train maintainers.
 
-- **Frontend:** React, TypeScript, Vite, TanStack Router and Query, Tailwind CSS and Storybook, in English and German
+- **Frontend:** React, TypeScript, Vite, TanStack Router and Query, Tailwind CSS, shadcn/ui and Storybook, in English and German
 - **Backend:** serverless Go on AWS Lambda, with DynamoDB, S3, SQS, Cognito and CloudFront
 - **Contract first:** one OpenAPI contract generates the TypeScript client, the API mocks and the Go server code
 - **Infrastructure as code:** AWS is defined in Terraform, with the plan shown on each pull request

@@ -24,7 +24,11 @@ Lead frontend engineer in Melbourne. I also build plugins for OpenMediaVault, th
 - [Screen Geometry](https://github.com/nader-eloshaiker/screen-geometry-app): compares screen sizes
 
 ## Security work on OpenMediaVault
-Credited in [about 30 security and hardening commits](https://github.com/search?q=repo%3Aopenmediavault%2Fopenmediavault+Eloshaiker&type=commits), as patch author or reporter. Highlights:
+Credited in [about 30 security and hardening commits](https://github.com/search?q=repo%3Aopenmediavault%2Fopenmediavault+Eloshaiker&type=commits), as patch author or reporter.
+
+Approved for Anthropic's [Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program) (Defense Access). My first review under it led to 17 of these fixes.
+
+Highlights:
 
 - [Email 2FA could be switched on or off without mailbox access](https://github.com/openmediavault/openmediavault/commit/27161c42f4943b5fc5037d4f1c45f090b5881672) (co-authored)
 - [A user could take over another user's home directory by creating it first](https://github.com/openmediavault/openmediavault/commit/5d37452502aa8ba58eefddd56460f69216f2c22f) (patch)

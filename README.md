@@ -3,7 +3,14 @@
 Lead frontend engineer in Melbourne. I also build plugins for OpenMediaVault, the open source network storage system for homes and small businesses, and find and patch security vulnerabilities in it.
 
 ## WheelHub
-[WheelHub](https://wheelhub.io) tracks train wheel wear for rail fleets. It places each gauge reading on its wheel, shows which wheels are closest to their limits, and forecasts lathe work. I build it in Melbourne with train maintainers in Australia. It is in open beta.
+[WheelHub](https://wheelhub.io) is a rail startup I founded, now in open beta. It's a multi-tenant SaaS on AWS that tracks train wheel wear: it places each gauge reading on its wheel, shows which wheels are closest to their limits, and forecasts lathe work. We're a small team in Australia, building it with train maintainers.
+
+- **Frontend:** React, TypeScript, Vite, TanStack Router and Query, Tailwind CSS and Storybook, in English and German
+- **Backend:** serverless Go on AWS Lambda, with DynamoDB, S3, SQS, Cognito and CloudFront
+- **Contract first:** one OpenAPI contract generates the TypeScript client, the API mocks and the Go server code
+- **Infrastructure as code:** AWS is defined in Terraform, with the plan shown on each pull request
+- **Architecture:** domain-driven services, event-driven processing of measurements, and written decision records
+- **Quality:** Vitest and Go tests, security scans and automated releases in GitHub Actions, plus Playwright tests against the full local stack
 
 ## OpenMediaVault plugins
 - [QNAP](https://github.com/nader-eloshaiker/openmediavault-qnap): fan control, LEDs and buttons after replacing QTS

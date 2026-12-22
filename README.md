@@ -2,6 +2,9 @@
 
 Lead frontend engineer in Melbourne. I also build plugins for OpenMediaVault, the open source network storage system for homes and small businesses, and find and patch security vulnerabilities in it.
 
+## WheelHub
+[WheelHub](https://wheelhub.io) tracks train wheel wear for rail fleets. It places each gauge reading on its wheel, shows which wheels are closest to their limits, and forecasts lathe work. I build it in Melbourne with train maintainers in Australia. It is in open beta.
+
 ## OpenMediaVault plugins
 - [QNAP](https://github.com/nader-eloshaiker/openmediavault-qnap): fan control, LEDs and buttons after replacing QTS
 - [NVIDIA GPU](https://github.com/nader-eloshaiker/openmediavault-nvidiamanagement): GPU monitoring, driver checks and alerts
